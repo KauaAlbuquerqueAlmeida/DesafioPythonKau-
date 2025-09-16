@@ -1,3 +1,4 @@
+// Nomes: Kauã de Albuquerque Almeida, Matheus Villar e Miguel Borges
 #include "DHT.h"
 
 #define DHTPIN 2   
